@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#2E4A62</color>
+    <color name="ink_deep">#20374A</color>
+    <color name="ink_soft">#63757F</color>
+    <color name="ink_text">#1B262E</color>
+    <color name="copper">#B1803C</color>
+    <color name="copper_light">#EADFCB</color>
+    <color name="cream">#F7F3EA</color>
+    <color name="cream_surface">#FFFDF8</color>
+    <color name="line">#E4DCCC</color>
+    <color name="paper">#FFFDF8</color>
+    <color name="night_bg">#0B0B0D</color>
+    <color name="scrim">#99000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="library_night_bg">#14120F</color>
+    <color name="library_night_surface">#1E1B17</color>
+    <color name="library_night_text">#F1EAE0</color>
+    <color name="library_night_soft">#A79C8E</color>
+    <color name="library_night_icon">#E8DFD2</color>
+    <color name="library_night_accent">#D2A76A</color>
+    <color name="black">#000000</color>
+</resources>
